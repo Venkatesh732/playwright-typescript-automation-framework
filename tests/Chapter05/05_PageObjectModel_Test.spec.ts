@@ -10,7 +10,10 @@ import { PlaylistPage } from '../../src/utils/pages/PlaylistPage';
 
 test('Page Object Model Test in Playwright', async({page})=>{
 
-
+//await page.setViewportSize({
+//  width: 1920,
+//  height: 1080,
+//})
     console.log('Test execution starts here...');
     // create object of homepage
 

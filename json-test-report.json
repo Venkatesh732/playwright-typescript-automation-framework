@@ -1,11 +1,6 @@
 {
   "config": {
-    "argv": [
-      "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Playwright using TypeScript\\node_modules\\@playwright\\test\\cli.js",
-      "test",
-      "--only-changed"
-    ],
+    "argv": [],
     "configFile": "C:\\Playwright using TypeScript\\playwright.config.ts",
     "rootDir": "C:/Playwright using TypeScript/tests",
     "failOnFlakyTests": false,
@@ -58,24 +53,21 @@
         "use": {
           "testIdAttribute": "data-tab-item",
           "screenshot": "on",
-          "video": "on",
+          "video": "off",
           "headless": false,
-          "trace": "on",
+          "trace": "off",
           "actionTimeout": 45000,
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
-          "viewport": {
-            "width": 1280,
-            "height": 720
+          "launchOptions": {
+            "args": [
+              "--start-maximized"
+            ]
           },
-          "screen": {
-            "width": 1920,
-            "height": 1080
-          },
-          "deviceScaleFactor": 1,
-          "isMobile": false,
-          "hasTouch": false,
-          "defaultBrowserType": "chromium",
-          "channel": "chrome"
+          "viewport": null,
+          "channel": "chrome",
+          "_optionContextReuseMode": "when-possible",
+          "_optionConnectOptions": {
+            "wsEndpoint": "ws://127.0.0.1:51931/63e93d331ceb524eaf3171e1441fb08d"
+          }
         },
         "dependencies": [],
         "ignoreSnapshots": false,
@@ -115,8 +107,8 @@
     },
     "shard": null,
     "tags": [],
-    "updateSnapshots": "default",
-    "updateSourceMethod": "patch",
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
     "version": "1.65.1",
     "workers": 1,
     "webServer": null
@@ -144,7 +136,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 11709,
+                  "duration": 9601,
                   "errors": [],
                   "stdout": [
                     {
@@ -153,23 +145,13 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T06:21:02.910Z",
+                  "startTime": "2026-12-15T11:41:29.898Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "screenshot",
                       "contentType": "image/png",
                       "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\\test-finished-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\\video.webm"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\\trace.zip"
                     }
                   ]
                 }
@@ -187,8 +169,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-15T06:21:00.704Z",
-    "duration": 15795.726,
+    "startTime": "2026-12-15T11:41:27.160Z",
+    "duration": 12949.5,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

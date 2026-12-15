@@ -50,6 +50,16 @@ export default defineConfig({
     trace: 'on',
 
     actionTimeout:45000,  //actions like click,fill,check,selectoption and more need to be completed under 20seconds
+
+    launchOptions:{
+      args:['--start-maximized'] 
+    },
+     viewport: null,
+
+     // viewport: {
+       // width: 1920,
+       //height: 1080,
+       // },
   },
 
   /* Configure projects for major browsers */
@@ -86,7 +96,8 @@ export default defineConfig({
     //  },
      {
        name: 'Google Chrome',
-       use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+       use: {  channel: 'chrome' },
+       
      },
   ],
 
