@@ -11,7 +11,7 @@ import { PlaylistPage } from '../../src/utils/pages/PlaylistPage';
 test('Page Object Model Test in Playwright', async({page})=>{
 
 
-
+    console.log('Test execution starts here...');
     // create object of homepage
 
     const homePage = new HomePage(page);
