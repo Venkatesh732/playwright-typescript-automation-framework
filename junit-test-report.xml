@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="20.302827999999995">
+<testsuite name="Chapter05\05_PageObjectModel_Test.spec.ts" timestamp="2026-12-14T11:28:20.472Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="17.41" errors="0">
+<testcase name="Page Object Model Test in Playwright" classname="Chapter05\05_PageObjectModel_Test.spec.ts" time="17.41">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
