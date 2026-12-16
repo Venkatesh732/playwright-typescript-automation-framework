@@ -1,8 +1,8 @@
 // Import Playwright module
 import {test, expect} from '@playwright/test'
-import { HomePage } from '../../src/utils/pages/HomePage';
-import { ResultPage } from '../../src/utils/pages/ResultPage';
-import { PlaylistPage } from '../../src/utils/pages/PlaylistPage';
+import { HomePage } from '../../src/pages/HomePage';
+import { ResultPage } from '../../src/pages/ResultPage';
+import { PlaylistPage } from '../../src/pages/PlaylistPage';
 
 
 

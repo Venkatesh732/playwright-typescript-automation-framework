@@ -66,7 +66,7 @@
           "channel": "chrome",
           "_optionContextReuseMode": "when-possible",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:51931/63e93d331ceb524eaf3171e1441fb08d"
+            "wsEndpoint": "ws://127.0.0.1:58503/e3ebec1c27f3dc897906c13f2a58aa17"
           }
         },
         "dependencies": [],
@@ -115,13 +115,13 @@
   },
   "suites": [
     {
-      "title": "Chapter05\\05_PageObjectModel_Test.spec.ts",
-      "file": "Chapter05/05_PageObjectModel_Test.spec.ts",
+      "title": "Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+      "file": "Chapter05/04_DataDrivenTestingUsingEXCEL.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "Page Object Model Test in Playwright",
+          "title": "Data Driven Testing using EXCEL file in Playwright: Playwright TypeScript by Testers Talk",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,25 +133,21 @@
               "projectName": "Google Chrome",
               "results": [
                 {
-                  "workerIndex": 0,
+                  "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9601,
+                  "duration": 5062,
                   "errors": [],
-                  "stdout": [
-                    {
-                      "text": "Test execution starts here...\n"
-                    }
-                  ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T11:41:29.898Z",
+                  "startTime": "2026-12-16T04:45:40.349Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "screenshot",
                       "contentType": "image/png",
-                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\\test-finished-1.png"
+                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-04_DataDrivenTes-1cfaa--TypeScript-by-Testers-Talk-Google-Chrome\\test-finished-1.png"
                     }
                   ]
                 }
@@ -159,21 +155,149 @@
               "status": "expected"
             }
           ],
-          "id": "c6b59f8ffec57e49c6c7-a9d72d4003b5a31ad85a",
-          "file": "Chapter05/05_PageObjectModel_Test.spec.ts",
-          "line": 11,
-          "column": 1
+          "id": "b4520ccee05fcc7ad463-7921301ecd2bde0d8368",
+          "file": "Chapter05/04_DataDrivenTestingUsingEXCEL.spec.ts",
+          "line": 13,
+          "column": 6
+        },
+        {
+          "title": "Data Driven Testing using EXCEL file in Playwright: JavaScript by Testers Talk",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10289,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"JavaScript by Testers Talk\u001b[7m ✅\u001b[27m - YouTube\"\u001b[39m\nReceived: \u001b[31m\"JavaScript by Testers Talk\u001b[7m☑️\u001b[27m - YouTube\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 60000ms\u001b[22m\n\u001b[2m    4 × locator resolved to <html class=\"\" lang=\"en-us\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"Brave Search\"\u001b[22m\n\u001b[2m    - waiting for \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\"\u001b[22m\n\u001b[2m    - locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m    - unexpected value \"\"\u001b[22m\n\u001b[2m    7 × locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"JavaScript by Testers Talk☑️ - YouTube\"\u001b[22m\n\u001b[2m  - Target page, context or browser has been closed\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"JavaScript by Testers Talk\u001b[7m ✅\u001b[27m - YouTube\"\u001b[39m\nReceived: \u001b[31m\"JavaScript by Testers Talk\u001b[7m☑️\u001b[27m - YouTube\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 60000ms\u001b[22m\n\u001b[2m    4 × locator resolved to <html class=\"\" lang=\"en-us\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"Brave Search\"\u001b[22m\n\u001b[2m    - waiting for \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\"\u001b[22m\n\u001b[2m    - locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m    - unexpected value \"\"\u001b[22m\n\u001b[2m    7 × locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"JavaScript by Testers Talk☑️ - YouTube\"\u001b[22m\n\u001b[2m  - Target page, context or browser has been closed\u001b[22m\n\n    at C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts:25:28",
+                    "location": {
+                      "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                      "column": 28,
+                      "line": 25
+                    },
+                    "snippet": " \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m//validate web page title\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveTitle(record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m\u001b[33m+\u001b[39m \u001b[32m' ✅ - YouTube'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\n \u001b[90m 27 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                        "column": 28,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"JavaScript by Testers Talk\u001b[7m ✅\u001b[27m - YouTube\"\u001b[39m\nReceived: \u001b[31m\"JavaScript by Testers Talk\u001b[7m☑️\u001b[27m - YouTube\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 60000ms\u001b[22m\n\u001b[2m    4 × locator resolved to <html class=\"\" lang=\"en-us\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"Brave Search\"\u001b[22m\n\u001b[2m    - waiting for \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB\"\u001b[22m\n\u001b[2m    - locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m    - unexpected value \"\"\u001b[22m\n\u001b[2m    7 × locator resolved to <html lang=\"en\" typography=\"\" system-icons=\"\" darker-dark-theme=\"\" color-version=\"v2_0\" typography-spacing=\"\" darker-dark-theme-deprecate=\"\">…</html>\u001b[22m\n\u001b[2m      - unexpected value \"JavaScript by Testers Talk☑️ - YouTube\"\u001b[22m\n\u001b[2m  - Target page, context or browser has been closed\u001b[22m\n\n\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m//validate web page title\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveTitle(record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m\u001b[33m+\u001b[39m \u001b[32m' ✅ - YouTube'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\n \u001b[90m 27 |\u001b[39m }\n\u001b[2m    at C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts:25:28\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T04:45:45.888Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-04_DataDrivenTes-8819f--JavaScript-by-Testers-Talk-Google-Chrome\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                    "column": 28,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b4520ccee05fcc7ad463-319ece63e2bbfbc62394",
+          "file": "Chapter05/04_DataDrivenTestingUsingEXCEL.spec.ts",
+          "line": 13,
+          "column": 6
+        },
+        {
+          "title": "Data Driven Testing using EXCEL file in Playwright: Postman by Testers Talk",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2312,
+                  "error": {
+                    "message": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Postman by Testers Talk' }).first()\u001b[22m\n\u001b[2m    - waiting for \"https://search.brave.com/search?q=Postman+by+Testers+Talk%0D%0A&source=web\" navigation to finish...\u001b[22m\n",
+                    "stack": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Postman by Testers Talk' }).first()\u001b[22m\n\u001b[2m    - waiting for \"https://search.brave.com/search?q=Postman+by+Testers+Talk%0D%0A&source=web\" navigation to finish...\u001b[22m\n\n    at C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts:22:71",
+                    "location": {
+                      "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                      "column": 71,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m     \u001b[90m//Click on playlist\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m//validate web page title\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveTitle(record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m\u001b[33m+\u001b[39m \u001b[32m' ✅ - YouTube'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                        "column": 71,
+                        "line": 22
+                      },
+                      "message": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Postman by Testers Talk' }).first()\u001b[22m\n\u001b[2m    - waiting for \"https://search.brave.com/search?q=Postman+by+Testers+Talk%0D%0A&source=web\" navigation to finish...\u001b[22m\n\n\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m     \u001b[90m//Click on playlist\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m//validate web page title\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveTitle(record\u001b[33m.\u001b[39m\u001b[33mSkill1\u001b[39m\u001b[33m+\u001b[39m \u001b[32m' ✅ - YouTube'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts:22:71\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-16T04:45:57.901Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Playwright using TypeScript\\test-results\\Chapter05-04_DataDrivenTes-26272-ght-Postman-by-Testers-Talk-Google-Chrome\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Playwright using TypeScript\\tests\\Chapter05\\04_DataDrivenTestingUsingEXCEL.spec.ts",
+                    "column": 71,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b4520ccee05fcc7ad463-c9e68c03cbe186ff8635",
+          "file": "Chapter05/04_DataDrivenTestingUsingEXCEL.spec.ts",
+          "line": 13,
+          "column": 6
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-15T11:41:27.160Z",
-    "duration": 12949.5,
+    "startTime": "2026-12-16T04:45:37.530Z",
+    "duration": 22937.150999999983,
     "expected": 1,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 2,
     "flaky": 0
   }
 }

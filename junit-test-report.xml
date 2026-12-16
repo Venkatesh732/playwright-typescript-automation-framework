@@ -1,12 +1,78 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.9495">
-<testsuite name="Chapter05\05_PageObjectModel_Test.spec.ts" timestamp="2026-12-15T11:41:28.534Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="9.601" errors="0">
-<testcase name="Page Object Model Test in Playwright" classname="Chapter05\05_PageObjectModel_Test.spec.ts" time="9.601">
+<testsuites id="" name="" tests="3" failures="1" skipped="0" errors="1" time="22.937150999999982">
+<testsuite name="Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts" timestamp="2026-12-16T04:45:38.950Z" hostname="Google Chrome" tests="3" failures="1" skipped="0" time="17.663" errors="1">
+<testcase name="Data Driven Testing using EXCEL file in Playwright: Playwright TypeScript by Testers Talk" classname="Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts" time="5.062">
 <system-out>
-<![CDATA[Test execution starts here...
-
-[[ATTACHMENT|test-results\Chapter05-05_PageObjectMod-671cd-ct-Model-Test-in-Playwright-Google-Chrome\test-finished-1.png]]
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter05-04_DataDrivenTes-1cfaa--TypeScript-by-Testers-Talk-Google-Chrome\test-finished-1.png]]
 ]]>
 </system-out>
+</testcase>
+<testcase name="Data Driven Testing using EXCEL file in Playwright: JavaScript by Testers Talk" classname="Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts" time="10.289">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter05-04_DataDrivenTes-8819f--JavaScript-by-Testers-Talk-Google-Chrome\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveTitle(expected) failed" type="expect.toHaveTitle">
+<![CDATA[  [Google Chrome] › Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts:13:6 › Data Driven Testing using EXCEL file in Playwright: JavaScript by Testers Talk 
+
+    Error: expect(page).toHaveTitle(expected) failed
+
+    Expected: "JavaScript by Testers Talk ✅ - YouTube"
+    Received: "JavaScript by Testers Talk☑️ - YouTube"
+
+    Call log:
+      - Expect "toHaveTitle" with timeout 60000ms
+        4 × locator resolved to <html class="" lang="en-us">…</html>
+          - unexpected value "Brave Search"
+        - waiting for "https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB" navigation to finish...
+        - navigated to "https://www.youtube.com/playlist?list=PLUeDIlio4THFLrS29tJnP9yz-QKhn4mdB"
+        - locator resolved to <html lang="en" typography="" system-icons="" darker-dark-theme="" color-version="v2_0" typography-spacing="" darker-dark-theme-deprecate="">…</html>
+        - unexpected value ""
+        7 × locator resolved to <html lang="en" typography="" system-icons="" darker-dark-theme="" color-version="v2_0" typography-spacing="" darker-dark-theme-deprecate="">…</html>
+          - unexpected value "JavaScript by Testers Talk☑️ - YouTube"
+      - Target page, context or browser has been closed
+
+
+      23 |
+      24 |     //validate web page title
+    > 25 |         await expect(page).toHaveTitle(record.Skill1+ ' ✅ - YouTube');
+         |                            ^
+      26 | })
+      27 | }
+        at C:\Playwright using TypeScript\tests\Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts:25:28
+
+    Error Context: ..\test-results\Chapter05-04_DataDrivenTes-8819f--JavaScript-by-Testers-Talk-Google-Chrome\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Data Driven Testing using EXCEL file in Playwright: Postman by Testers Talk" classname="Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts" time="2.312">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter05-04_DataDrivenTes-26272-ght-Postman-by-Testers-Talk-Google-Chrome\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [Google Chrome] › Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts:13:6 › Data Driven Testing using EXCEL file in Playwright: Postman by Testers Talk 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('link', { name: 'Postman by Testers Talk' }).first()
+        - waiting for "https://search.brave.com/search?q=Postman+by+Testers+Talk%0D%0A&source=web" navigation to finish...
+
+
+      20 |
+      21 |     //Click on playlist
+    > 22 |         await page.getByRole('link', { name: record.Skill1 }).first().click();
+         |                                                                       ^
+      23 |
+      24 |     //validate web page title
+      25 |         await expect(page).toHaveTitle(record.Skill1+ ' ✅ - YouTube');
+        at C:\Playwright using TypeScript\tests\Chapter05\04_DataDrivenTestingUsingEXCEL.spec.ts:22:71
+
+    Error Context: ..\test-results\Chapter05-04_DataDrivenTes-26272-ght-Postman-by-Testers-Talk-Google-Chrome\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
 </testsuites>
