@@ -1,12 +1,16 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="9.284516999999992">
-<testsuite name="Chapter05\07_Optimized_POM_Test.spec.ts" timestamp="2026-12-16T05:45:33.907Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="6.022" errors="0">
-<testcase name="Optimized POM in Playwright" classname="Chapter05\07_Optimized_POM_Test.spec.ts" time="6.022">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="18.123880999999997">
+<testsuite name="Chapter05\08_RunTestBasedOnENV.spec.ts" timestamp="2026-12-16T13:14:47.811Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="14.68" errors="0">
+<testcase name="Run Test Based on ENV in Playwright" classname="Chapter05\08_RunTestBasedOnENV.spec.ts" time="14.68">
 <system-out>
 <![CDATA[Global before is running...
 Test execution starts here...
+Tests are running in qa env.
+Skill:Playwright TypeScript by Testers Talk
+Skill:Cypress by Testers Talk
+Skill:JavaScript by Testers Talk
 Global afterEach is running...
 
-[[ATTACHMENT|test-results\Chapter05-07_Optimized_POM_Test-Optimized-POM-in-Playwright-Google-Chrome\test-finished-1.png]]
+[[ATTACHMENT|test-results\Chapter05-08_RunTestBasedO-2f122--Based-on-ENV-in-Playwright-Google-Chrome\test-finished-1.png]]
 ]]>
 </system-out>
 </testcase>
