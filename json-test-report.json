@@ -66,7 +66,7 @@
           "channel": "chrome",
           "_optionContextReuseMode": "when-possible",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:57389/32158c3a5fd7d95eb0dca50d781ffd2e"
+            "wsEndpoint": "ws://127.0.0.1:62064/e5774ceb1cedc4f0b3275d3db368b5ce"
           }
         },
         "dependencies": [],
@@ -115,13 +115,13 @@
   },
   "suites": [
     {
-      "title": "Chapter06\\01_POST_API_Request_Static.spec.ts",
-      "file": "Chapter06/01_POST_API_Request_Static.spec.ts",
+      "title": "Chapter06\\02_POST_API_Request_Dynamic.spec.ts",
+      "file": "Chapter06/02_POST_API_Request_Dynamic.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "Create POST API Request using static file in playwright & typescript",
+          "title": "Create POST API Request using Dynamic api request in playwright & typescript",
           "ok": true,
           "tags": [],
           "tests": [
@@ -133,19 +133,19 @@
               "projectName": "Google Chrome",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 2,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1277,
+                  "duration": 1738,
                   "errors": [],
                   "stdout": [
                     {
-                      "text": "POST API Response:{\n  \"bookingid\": 244,\n  \"booking\": {\n    \"firstname\": \"Venkatesh\",\n    \"lastname\": \"Tupakula\",\n    \"totalprice\": 1000,\n    \"depositpaid\": false,\n    \"bookingdates\": {\n      \"checkin\": \"2018-12-13\",\n      \"checkout\": \"2022-08-04\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
+                      "text": "POST API Response:{\n  \"bookingid\": 2146,\n  \"booking\": {\n    \"firstname\": \"Midhun\",\n    \"lastname\": \"Tupakula\",\n    \"totalprice\": 1000,\n    \"depositpaid\": false,\n    \"bookingdates\": {\n      \"checkin\": \"2018-12-13\",\n      \"checkout\": \"2022-08-04\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-28T07:10:59.281Z",
+                  "startTime": "2026-12-28T12:24:34.974Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -153,9 +153,9 @@
               "status": "expected"
             }
           ],
-          "id": "4c9d05119d28b80d2acc-d567c801f4a37ad9f6ee",
-          "file": "Chapter06/01_POST_API_Request_Static.spec.ts",
-          "line": 13,
+          "id": "45fd346429f76229a967-37b86cc7084819f8d903",
+          "file": "Chapter06/02_POST_API_Request_Dynamic.spec.ts",
+          "line": 76,
           "column": 1
         }
       ]
@@ -163,8 +163,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-28T07:10:56.795Z",
-    "duration": 3891.371999999974,
+    "startTime": "2026-12-28T12:24:32.108Z",
+    "duration": 4821.669000000227,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

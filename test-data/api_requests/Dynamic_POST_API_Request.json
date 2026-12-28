@@ -1,0 +1,11 @@
+{
+    "firstname": "{0}",
+    "lastname": "{1}",
+    "totalprice": "{2}",
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2018-12-13",
+        "checkout": "2022-08-04"
+    },
+    "additionalneeds": "Breakfast"
+}

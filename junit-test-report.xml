@@ -1,11 +1,11 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.891371999999974">
-<testsuite name="Chapter06\01_POST_API_Request_Static.spec.ts" timestamp="2026-12-28T07:10:58.085Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.277" errors="0">
-<testcase name="Create POST API Request using static file in playwright &amp; typescript" classname="Chapter06\01_POST_API_Request_Static.spec.ts" time="1.277">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.821669000000227">
+<testsuite name="Chapter06\02_POST_API_Request_Dynamic.spec.ts" timestamp="2026-12-28T12:24:33.498Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.738" errors="0">
+<testcase name="Create POST API Request using Dynamic api request in playwright &amp; typescript" classname="Chapter06\02_POST_API_Request_Dynamic.spec.ts" time="1.738">
 <system-out>
 <![CDATA[POST API Response:{
-  "bookingid": 244,
+  "bookingid": 2146,
   "booking": {
-    "firstname": "Venkatesh",
+    "firstname": "Midhun",
     "lastname": "Tupakula",
     "totalprice": 1000,
     "depositpaid": false,
