@@ -1,16 +1,21 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="18.123880999999997">
-<testsuite name="Chapter05\08_RunTestBasedOnENV.spec.ts" timestamp="2026-12-16T13:14:47.811Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="14.68" errors="0">
-<testcase name="Run Test Based on ENV in Playwright" classname="Chapter05\08_RunTestBasedOnENV.spec.ts" time="14.68">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.891371999999974">
+<testsuite name="Chapter06\01_POST_API_Request_Static.spec.ts" timestamp="2026-12-28T07:10:58.085Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.277" errors="0">
+<testcase name="Create POST API Request using static file in playwright &amp; typescript" classname="Chapter06\01_POST_API_Request_Static.spec.ts" time="1.277">
 <system-out>
-<![CDATA[Global before is running...
-Test execution starts here...
-Tests are running in qa env.
-Skill:Playwright TypeScript by Testers Talk
-Skill:Cypress by Testers Talk
-Skill:JavaScript by Testers Talk
-Global afterEach is running...
-
-[[ATTACHMENT|test-results\Chapter05-08_RunTestBasedO-2f122--Based-on-ENV-in-Playwright-Google-Chrome\test-finished-1.png]]
+<![CDATA[POST API Response:{
+  "bookingid": 244,
+  "booking": {
+    "firstname": "Venkatesh",
+    "lastname": "Tupakula",
+    "totalprice": 1000,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2018-12-13",
+      "checkout": "2022-08-04"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
 ]]>
 </system-out>
 </testcase>
