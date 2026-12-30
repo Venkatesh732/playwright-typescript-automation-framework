@@ -66,7 +66,7 @@
           "channel": "chrome",
           "_optionContextReuseMode": "when-possible",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:62064/e5774ceb1cedc4f0b3275d3db368b5ce"
+            "wsEndpoint": "ws://127.0.0.1:55796/ba982359b0afc9c7e58ec738c0c3fa6c"
           }
         },
         "dependencies": [],
@@ -133,19 +133,19 @@
               "projectName": "Google Chrome",
               "results": [
                 {
-                  "workerIndex": 2,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1738,
+                  "duration": 2292,
                   "errors": [],
                   "stdout": [
                     {
-                      "text": "POST API Response:{\n  \"bookingid\": 2146,\n  \"booking\": {\n    \"firstname\": \"Midhun\",\n    \"lastname\": \"Tupakula\",\n    \"totalprice\": 1000,\n    \"depositpaid\": false,\n    \"bookingdates\": {\n      \"checkin\": \"2018-12-13\",\n      \"checkout\": \"2022-08-04\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
+                      "text": "POST API Response:{\n  \"bookingid\": 3846,\n  \"booking\": {\n    \"firstname\": \"Nova\",\n    \"lastname\": \"Reichel\",\n    \"totalprice\": 2071,\n    \"depositpaid\": false,\n    \"bookingdates\": {\n      \"checkin\": \"2018-12-13\",\n      \"checkout\": \"2022-08-04\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-28T12:24:34.974Z",
+                  "startTime": "2026-12-30T10:37:51.290Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -155,7 +155,7 @@
           ],
           "id": "45fd346429f76229a967-37b86cc7084819f8d903",
           "file": "Chapter06/02_POST_API_Request_Dynamic.spec.ts",
-          "line": 76,
+          "line": 18,
           "column": 1
         }
       ]
@@ -163,8 +163,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-28T12:24:32.108Z",
-    "duration": 4821.669000000227,
+    "startTime": "2026-12-30T10:37:47.662Z",
+    "duration": 6101.781000000192,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

@@ -1,13 +1,13 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.821669000000227">
-<testsuite name="Chapter06\02_POST_API_Request_Dynamic.spec.ts" timestamp="2026-12-28T12:24:33.498Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.738" errors="0">
-<testcase name="Create POST API Request using Dynamic api request in playwright &amp; typescript" classname="Chapter06\02_POST_API_Request_Dynamic.spec.ts" time="1.738">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="6.101781000000192">
+<testsuite name="Chapter06\02_POST_API_Request_Dynamic.spec.ts" timestamp="2026-12-30T10:37:49.431Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.292" errors="0">
+<testcase name="Create POST API Request using Dynamic api request in playwright &amp; typescript" classname="Chapter06\02_POST_API_Request_Dynamic.spec.ts" time="2.292">
 <system-out>
 <![CDATA[POST API Response:{
-  "bookingid": 2146,
+  "bookingid": 3846,
   "booking": {
-    "firstname": "Midhun",
-    "lastname": "Tupakula",
-    "totalprice": 1000,
+    "firstname": "Nova",
+    "lastname": "Reichel",
+    "totalprice": 2071,
     "depositpaid": false,
     "bookingdates": {
       "checkin": "2018-12-13",

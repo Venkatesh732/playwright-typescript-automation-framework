@@ -1,0 +1,14 @@
+POST API Response:{
+  "bookingid": 3846,
+  "booking": {
+    "firstname": "Nova",
+    "lastname": "Reichel",
+    "totalprice": 2071,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2018-12-13",
+      "checkout": "2022-08-04"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
