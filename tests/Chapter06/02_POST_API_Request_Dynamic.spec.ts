@@ -22,6 +22,57 @@ test("Create POST API Request using Dynamic api request in playwright & typescri
     const filePath = path.join(__dirname, '../../test-data/api_requests/Dynamic_POST_API_Request.json');
     const jsonTemplate = fs.readFileSync(filePath, 'utf-8');
 
+    const values =['Venkatesh', 'Tupakula', 1000];
+
+    //Updating POST API request body
+    const postAPIRequest = await formatAPIRequest(jsonTemplate, values);
+
+
+     // create POST API request
+    const postAPIResponse = await request.post(`/booking`,{data:JSON.parse(postAPIRequest)});
+
+    // Convert response to JSON
+    const jsonPOSTAPIResponse = await postAPIResponse.json();
+
+    // Print API response
+    console.log('POST API Response:' +JSON.stringify(jsonPOSTAPIResponse,null,2));
+
+    // Validate response status
+    expect(postAPIResponse.status()).toBe(200);
+   
+    //validate status text
+    expect(postAPIResponse.statusText()).toBe('OK');
+
+    //validate response header
+    expect(postAPIResponse.headers()['content-type']).toContain('application/json');
+
+    //validate property/key names
+    expect(jsonPOSTAPIResponse.booking).toHaveProperty('firstname');
+    expect(jsonPOSTAPIResponse.booking).toHaveProperty('lastname');
+
+    expect(jsonPOSTAPIResponse.booking.bookingdates).toHaveProperty('checkin');
+    expect(jsonPOSTAPIResponse.booking.bookingdates).toHaveProperty('checkout');
+
+    //validate API Response body
+    expect(jsonPOSTAPIResponse.bookingid).toBeGreaterThan(0);
+    expect(jsonPOSTAPIResponse.booking.firstname).toBe('Venkatesh');
+    expect(jsonPOSTAPIResponse.booking.lastname).toBe('Tupakula');
+
+    expect(jsonPOSTAPIResponse.booking.bookingdates.checkin).toBe('2018-12-13');
+    expect(jsonPOSTAPIResponse.booking.bookingdates.checkout).toBe('2022-08-04');
+
+    expect(jsonPOSTAPIResponse.booking.additionalneeds).toBe('Breakfast');
+
+});
+
+//write a test
+test("Create POST API Request using Dynamic api request runtime in playwright & typescript", async({request})=>{
+
+
+    //Reading JSON file
+    const filePath = path.join(__dirname, '../../test-data/api_requests/Dynamic_POST_API_Request.json');
+    const jsonTemplate = fs.readFileSync(filePath, 'utf-8');
+
     const firstName = faker.person.firstName();
     const lastName = faker.person.lastName();
     const totalPrice = faker.number.int({min:1000, max:10000});

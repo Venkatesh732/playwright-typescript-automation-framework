@@ -1,0 +1,14 @@
+POST API Response:{
+  "bookingid": 3085,
+  "booking": {
+    "firstname": "Venkatesh",
+    "lastname": "Tupakula",
+    "totalprice": 1000,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2018-12-13",
+      "checkout": "2022-08-04"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
