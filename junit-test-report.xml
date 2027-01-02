@@ -1,17 +1,17 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.9330789999999975">
-<testsuite name="Chapter06\02_POST_API_Request_Dynamic.spec.ts" timestamp="2026-12-30T10:46:28.309Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.091" errors="0">
-<testcase name="Create POST API Request using Dynamic api request runtime in playwright &amp; typescript" classname="Chapter06\02_POST_API_Request_Dynamic.spec.ts" time="1.091">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.339975000000093">
+<testsuite name="Chapter06\03_Dynamic_TypeSafety_POST_API_Request.spec.ts" timestamp="2027-01-02T06:50:13.174Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.055" errors="0">
+<testcase name="Create POST API Request using Dynamic api request runtime in playwright &amp; typescript" classname="Chapter06\03_Dynamic_TypeSafety_POST_API_Request.spec.ts" time="2.055">
 <system-out>
 <![CDATA[POST API Response:{
-  "bookingid": 3198,
+  "bookingid": 5048,
   "booking": {
-    "firstname": "Leonora",
-    "lastname": "Nolan",
-    "totalprice": 9399,
-    "depositpaid": false,
+    "firstname": "Aric",
+    "lastname": "Cassin",
+    "totalprice": 2121,
+    "depositpaid": true,
     "bookingdates": {
-      "checkin": "2018-12-13",
-      "checkout": "2022-08-04"
+      "checkin": "2027-01-02",
+      "checkout": "2027-01-05"
     },
     "additionalneeds": "Breakfast"
   }

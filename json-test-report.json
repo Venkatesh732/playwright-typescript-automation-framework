@@ -66,7 +66,7 @@
           "channel": "chrome",
           "_optionContextReuseMode": "when-possible",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:58474/57ff1d853057b534ac4ba74040a8401d"
+            "wsEndpoint": "ws://127.0.0.1:63954/beaf6bef950be6086e78780ad058f9a5"
           }
         },
         "dependencies": [],
@@ -115,8 +115,8 @@
   },
   "suites": [
     {
-      "title": "Chapter06\\02_POST_API_Request_Dynamic.spec.ts",
-      "file": "Chapter06/02_POST_API_Request_Dynamic.spec.ts",
+      "title": "Chapter06\\03_Dynamic_TypeSafety_POST_API_Request.spec.ts",
+      "file": "Chapter06/03_Dynamic_TypeSafety_POST_API_Request.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
@@ -136,16 +136,16 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1091,
+                  "duration": 2055,
                   "errors": [],
                   "stdout": [
                     {
-                      "text": "POST API Response:{\n  \"bookingid\": 3198,\n  \"booking\": {\n    \"firstname\": \"Leonora\",\n    \"lastname\": \"Nolan\",\n    \"totalprice\": 9399,\n    \"depositpaid\": false,\n    \"bookingdates\": {\n      \"checkin\": \"2018-12-13\",\n      \"checkout\": \"2022-08-04\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
+                      "text": "POST API Response:{\n  \"bookingid\": 5048,\n  \"booking\": {\n    \"firstname\": \"Aric\",\n    \"lastname\": \"Cassin\",\n    \"totalprice\": 2121,\n    \"depositpaid\": true,\n    \"bookingdates\": {\n      \"checkin\": \"2027-01-02\",\n      \"checkout\": \"2027-01-05\"\n    },\n    \"additionalneeds\": \"Breakfast\"\n  }\n}\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-30T10:46:30.151Z",
+                  "startTime": "2027-01-02T06:50:14.694Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -153,9 +153,9 @@
               "status": "expected"
             }
           ],
-          "id": "45fd346429f76229a967-89ab046a4cf6e91ef298",
-          "file": "Chapter06/02_POST_API_Request_Dynamic.spec.ts",
-          "line": 69,
+          "id": "10988db60ff76f57e08c-ab40f421df71b6b216d4",
+          "file": "Chapter06/03_Dynamic_TypeSafety_POST_API_Request.spec.ts",
+          "line": 16,
           "column": 1
         }
       ]
@@ -163,8 +163,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-30T10:46:26.462Z",
-    "duration": 4933.078999999998,
+    "startTime": "2027-01-02T06:50:11.554Z",
+    "duration": 5339.975000000093,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

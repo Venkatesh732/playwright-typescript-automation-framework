@@ -1,0 +1,14 @@
+POST API Response:{
+  "bookingid": 4649,
+  "booking": {
+    "firstname": "Pauline",
+    "lastname": "Kuphal",
+    "totalprice": 4583,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-01-02",
+      "checkout": "2027-01-05"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
